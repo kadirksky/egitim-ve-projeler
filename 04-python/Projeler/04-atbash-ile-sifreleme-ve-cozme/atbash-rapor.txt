@@ -1,0 +1,4 @@
+İşlem Türü : Şifre Çözme
+Giriş Dosyası : giris-metin.txt
+Çıkış Dosyası : cikis-metin.txt
+Geçen Süre: 0.00002390 saniye

@@ -1,0 +1,10 @@
+Kaynak : ornek-metin1.txt
+Toplam Kelime Sayısı : 46
+En Sık Kullanılan Kelime : galatasaray
+Cümle Sayısı : 5
+Ortalama Kelime Uzunluğu : 6.3478260869565215
+Aranan Kelime : turnuva
+Eşleşme Sayısı : 2
+Değiştirilen Kelime Sayısı: 2
+Analiz Süresi : 0.0001283999990846496
+Değiştirme Süresi : 7.679999907850288e-05

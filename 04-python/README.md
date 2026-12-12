@@ -1,0 +1,1 @@
+### Projeler '04-python\Projeler' kısmında bulunmaktadır.

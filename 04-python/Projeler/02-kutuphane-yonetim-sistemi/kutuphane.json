@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "ad": "Nutuk",
+        "yazar": "Mustafa Kemal Atatürk",
+        "oduncAlindi": false
+    },
+    {
+        "id": 2,
+        "ad": "Kürk Mantolu Madonna",
+        "yazar": "Sebahattin Ali",
+        "oduncAlindi": false
+    },
+    {
+        "id": 3,
+        "ad": "Kumarbaz",
+        "yazar": "Dostoyevski",
+        "oduncAlindi": false
+    }
+]

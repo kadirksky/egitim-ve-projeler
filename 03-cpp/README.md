@@ -1,0 +1,1 @@
+### Python Kısmında İlerlediğim İçin Maalesef Burası Boş
